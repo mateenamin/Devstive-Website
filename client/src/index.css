@@ -1,0 +1,203 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+@import "tailwindcss";
+
+@theme {
+  /* Colors */
+  --color-primary_white: #ffffff;
+  --color-error: #FF0000;
+  --color-primary_black: #000000;
+  --color-primary: #ff7955;
+  --color-company: #dee7f9;
+  --color-bggray: #f2f2f2;
+  --color-bggrayAdmin: #e6e6e6;
+  --color-graytext: #878787;
+  --color-darkbg: #061b36;
+  --color-bluetext: #778595;
+  --color-orangetext: #ff7955;
+  --color-admintext: #353333;
+  --color-mehroon: #872341;
+  --color-bluelight: #0f3361;
+  --color-bluedark: #031548;
+
+
+  /* Themes */
+  --font-poppins: Poppins, sans-serif;
+}
+
+
+@layer {
+ *{
+  @apply transition-all duration-500 ease-in-out
+ }
+  body {
+    @apply font-poppins ;
+  }
+}
+
+
+
+
+
+
+.isolate_container {
+  @apply px-7 md:px-10 lg:px-14    py-6 md:py-12 lg:py-24;
+}
+
+.full_container {
+  @apply py-6 md:py-12 lg:py-24;
+}
+
+.image_container {
+  @apply px-7 md:px-10 lg:px-14     py-6 md:py-12 lg:py-24 h-48 md:h-96;
+}
+
+.isolate_bars {
+  @apply px-7 md:px-10 lg:px-14     py-2 md:py-3 lg:py-4;
+}
+
+.child_bars {
+  @apply px-7 md:px-10 lg:px-14     pt-2 md:pt-3 lg:pt-4;
+}
+
+.child_container {
+  @apply px-7 md:px-10 lg:px-14     pt-6 md:pt-12 lg:pt-24;
+}
+
+.button {
+  @apply py-5;
+}
+.buttonadmin {
+  @apply py-3;
+}
+
+
+.inputfield {
+  @apply py-3 px-6;
+}
+
+.searchfield {
+  @apply py-2 px-6;
+}
+
+.container_difference {
+  @apply gap-3 md:gap-6 lg:gap-12 xl:gap-20;
+}
+
+.spaceItems {
+  @apply space-y-6;
+}
+
+/* Padding Classes*/
+.paddingleft {
+  @apply pl-7 md:pl-10 lg:pl-14;
+}
+.paddingLeft {
+  @apply md:pl-10 lg:pl-14;
+}
+.paddingright {
+  @apply pr-7 md:pr-10 lg:pr-14;
+}
+.paddingtop {
+  @apply pt-6 md:pt-12 lg:pt-24;
+}
+.paddingbottom {
+  @apply pb-6 md:pb-12 lg:pb-24;
+}
+
+/* components */
+.dualcomponent {
+  @apply flex justify-between items-center;
+}
+
+/* Font Configuration */
+
+.title {
+  @apply text-3xl lg:text-5xl xl:text-7xl;
+}
+.heading {
+  @apply text-xl lg:text-3xl xl:text-5xl;
+}
+.subheading {
+  @apply text-lg lg:text-2xl xl:text-4xl;
+}
+.subheading2 {
+  @apply text-base lg:text-xl xl:text-3xl;
+}
+.subheading3 {
+  @apply text-base lg:text-lg xl:text-2xl;
+}
+
+.content {
+  @apply text-sm lg:text-base xl:text-lg;
+}
+
+.minicontent {
+  @apply text-sm lg:text-sm xl:text-base;
+}
+.microcontent {
+  @apply text-xs;
+}
+
+.buttontext {
+  @apply text-base lg:text-lg xl:text-xl;
+}
+.inputtext {
+  @apply text-base lg:text-lg xl:text-xl;
+}
+
+.tablepadding {
+  @apply xl:p-6 lg:p-5 p-4;
+}
+
+
+
+/* Add this to your global CSS file */
+.hide-scrollbar::-webkit-scrollbar {
+  display: none; /* Safari and Chrome */
+}
+
+.hide-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
+
+.custom-placeholder::placeholder {
+  color: #17958c;
+}
+.first-box{
+background: linear-gradient(154.81deg, #AF39F9 -31.51%, #8D68FF 93.81%);
+}
+.second-box{
+background: linear-gradient(154.81deg, #FC3B5F -31.51%, #FC9541 93.81%);
+}
+.third-box{
+background: linear-gradient(154.81deg, #3AF3C0 -31.51%, #41E985 93.81%);
+}
+.fourth-box{
+background: linear-gradient(154.81deg, #D8B5FF -31.51%, #1EAE98 93.81%);
+}
+.fifth-box{
+background: linear-gradient(154.81deg, #FF61D2 -31.51%, #FE9090 93.81%);
+}
+.sixth-box{
+background: linear-gradient(154.81deg, #667EEA -31.51%, #764BA2 93.81%);
+}
+.seventh-box{
+background: linear-gradient(154.81deg, #061B36 -31.51%, #FF7955 93.81%);
+
+}
+.eigth-box{
+background: linear-gradient(154.81deg, #061B36 -31.51%, #FF7955 93.81%);
+}
+.shadow-box{
+background: linear-gradient(154.81deg, #061B36 -31.51%, #FF7955 93.81%);
+}
+
+/* Services Card */
+.truncate-multiline {
+  display: -webkit-box;
+  -webkit-line-clamp: 5; 
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
