@@ -8,7 +8,7 @@ const ContactInfoBar: React.FC = () => {
           <MapPin className="text-indigo-600" />
           <div>
             <h4 className="font-semibold">Address</h4>
-            <p>Softwicks HQ, Lahore, Pakistan</p>
+            <p>Devstive HQ, Lahore, Pakistan</p>
           </div>
         </div>
 

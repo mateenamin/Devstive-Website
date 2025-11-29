@@ -59,7 +59,7 @@ const WhyChooseUsSection: React.FC = () => {
           transition={{ duration: 0.6 }}
           className="subheading font-semibold mb-8"
         >
-          Why Choose <span className="text-indigo-600">Softwicks?</span>
+          Why Choose <span className="text-indigo-600">Devstive?</span>
         </motion.h2>
         <motion.p
           initial={{ opacity: 0 }}

@@ -4,7 +4,7 @@ import { CalendarDays } from "lucide-react";
 const timeline = [
   {
     year: "2019",
-    title: "Softwicks Founded",
+    title: "Devstive Founded",
     description: "Started with a small team passionate about software innovation and solving real-world problems.",
   },
   {

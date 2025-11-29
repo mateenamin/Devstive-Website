@@ -30,7 +30,7 @@ const JoinUsSection: React.FC = () => {
           whileInView={{ opacity: 1 }}
           transition={{ duration: 0.6, delay: 0.1 }}
         >
-          At <span className="font-semibold text-indigo-700">Softwicks</span>, we believe in growing together. We’re on the lookout for passionate developers, designers, and creative minds to join our mission.
+          At <span className="font-semibold text-indigo-700">Devstive</span>, we believe in growing together. We’re on the lookout for passionate developers, designers, and creative minds to join our mission.
         </motion.p>
 
         <motion.a

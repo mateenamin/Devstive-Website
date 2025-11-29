@@ -52,7 +52,7 @@ const BenefitSection: React.FC = () => {
           transition={{ duration: 0.6 }}
           className="subheading font-semibold mb-8"
         >
-         Why <span className="text-indigo-600">Choose Softwicks?</span>
+         Why <span className="text-indigo-600">Choose Devstive?</span>
         </motion.h2>
        
         <p className="text-gray-600 max-w-2xl mx-auto mb-12">

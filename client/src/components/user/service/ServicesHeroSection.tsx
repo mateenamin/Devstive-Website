@@ -28,7 +28,7 @@ const ServicesHeroSection: React.FC = () => {
           transition={{ delay: 0.2, duration: 0.6 }}
           className="text-lg text-gray-600 max-w-2xl mx-auto"
         >
-          Whether you're launching a startup or growing a global product, Softwicks
+          Whether you're launching a startup or growing a global product, Devstive
           offers agile, AI-powered development solutions tailored for real-world
           impact.
         </motion.p>

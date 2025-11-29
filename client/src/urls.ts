@@ -1,4 +1,4 @@
-export const baseurl = "https://softwicks-backend.vercel.app/"
+export const baseurl = "https://devstive-backend.vercel.app/"
 
 
 

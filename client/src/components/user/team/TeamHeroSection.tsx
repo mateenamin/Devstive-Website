@@ -29,7 +29,7 @@ const TeamHeroSection: React.FC = () => {
           transition={{ delay: 0.2, duration: 0.6 }}
           className="text-lg text-gray-600 max-w-2xl mx-auto"
         >
-          At Softwicks, our people are our power. We bring together a team of passionate developers, designers, strategists, and innovators dedicated to building world-class software solutions.
+          At Devstive, our people are our power. We bring together a team of passionate developers, designers, strategists, and innovators dedicated to building world-class software solutions.
         </motion.p>
       </div>
     </section>

@@ -58,13 +58,13 @@ const AboutSection: React.FC = () => {
 
           <motion.div className="flex flex-col gap-4 text-base text-gray-700" variants={childVariant}>
             <p>
-              At <strong>Softwicks</strong>, we build smart, scalable, and user-centric software solutions. From web and mobile apps to AI-driven tools and custom systems — we turn ideas into impactful digital products.
+              At <strong>Devstive</strong>, we build smart, scalable, and user-centric software solutions. From web and mobile apps to AI-driven tools and custom systems — we turn ideas into impactful digital products.
             </p>
             <p>
               With a focus on quality, innovation, and performance, our team delivers end-to-end services including development, design, SEO, testing, and content.
             </p>
             <p>
-              Whether you're starting up or scaling up, Softwicks is your trusted technology partner.
+              Whether you're starting up or scaling up, Devstive is your trusted technology partner.
             </p>
 
             <motion.div className="grid grid-cols-2 gap-3 mt-2" variants={childVariant}>

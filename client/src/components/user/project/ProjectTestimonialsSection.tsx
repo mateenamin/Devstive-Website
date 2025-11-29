@@ -6,7 +6,7 @@ const testimonials = [
     name: "Sarah Ahmed",
     role: "CTO, InnovateX",
     quote:
-      "The Softwicks team built our LMS platform flawlessly. Excellent delivery, great communication, and strong technical skills!",
+      "The Devstive team built our LMS platform flawlessly. Excellent delivery, great communication, and strong technical skills!",
     project: "EduSphere LMS",
     image: "/clients/sarah.png",
   },
@@ -14,7 +14,7 @@ const testimonials = [
     name: "Ali Khan",
     role: "CEO, TechNova",
     quote:
-      "Our AI tool wouldn’t exist without Softwicks. They solved complex NLP problems and delivered clean results — highly recommend.",
+      "Our AI tool wouldn’t exist without Devstive. They solved complex NLP problems and delivered clean results — highly recommend.",
     project: "AI Document Scanner",
     image: "/clients/ali.png",
   },

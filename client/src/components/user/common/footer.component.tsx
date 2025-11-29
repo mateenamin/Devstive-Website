@@ -21,7 +21,7 @@ const Footer: React.FC = () => {
           <p>dev.soft.wicks@gmail.com</p>
           <p>+92 335 4342880</p>
           <p className="text-gray-400">
-            ©2019 Softwicks / All rights reserved / Privacy
+            ©2019 Devstive / All rights reserved / Privacy
           </p>
         </div>
 
@@ -98,7 +98,7 @@ const Footer: React.FC = () => {
 
             <p className="text-sm text-gray-200">Let’s get connected and stay updated!</p>
             <p className="text-xs text-gray-400 w-full text-center md:text-right">
-              Developed by <span className="font-semibold text-white">Softwicks</span>
+              Developed by <span className="font-semibold text-white">Devstive</span>
             </p>
           </div>
         </div>

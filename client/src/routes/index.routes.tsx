@@ -13,7 +13,7 @@ import AboutPage from "@/pages/user/about.page";
 import ContactPage from "@/pages/user/contact.page";
 import ServicesPage from "@/pages/user/services.page";
 import ProjectsPage from "@/pages/user/projects.page";
-import TeamsPage from "@/pages/user/team.page";
+// import TeamsPage from "@/pages/user/team.page";
 
 
 // Common 404 Page
@@ -38,7 +38,7 @@ const Router = () => {
         { path: "contact", element: <ContactPage /> },
         { path: "services", element: <ServicesPage /> },
         { path: "projects", element: <ProjectsPage /> },
-        { path: "teams", element: <TeamsPage /> },
+        // { path: "teams", element: <TeamsPage /> },
       ],
     
     },

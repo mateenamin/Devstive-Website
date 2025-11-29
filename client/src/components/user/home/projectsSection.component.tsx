@@ -43,7 +43,7 @@ const ProjectsSection: React.FC = () => {
           </motion.h2>
 
           <motion.div className="flex flex-col gap-4 text-base text-gray-700" variants={childVariant}>
-            <p>At <strong>Softwicks</strong>, we engineer scalable, secure, and high-performing software solutions tailored to business needs. Our team leverages a wide spectrum of technologies to deliver enterprise-grade applications, AI-powered platforms, mobile solutions, and cloud-native systems.</p>
+            <p>At <strong>Devstive</strong>, we engineer scalable, secure, and high-performing software solutions tailored to business needs. Our team leverages a wide spectrum of technologies to deliver enterprise-grade applications, AI-powered platforms, mobile solutions, and cloud-native systems.</p>
             <p>We follow industry best practices and modern software engineering standards to ensure maintainability, performance, and scalability at every stage of development.</p>
 
             <motion.div className="grid grid-cols-2 gap-3 mt-2" variants={childVariant}>

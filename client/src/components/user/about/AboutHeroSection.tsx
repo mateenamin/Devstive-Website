@@ -27,7 +27,7 @@ const AboutHeroSection: React.FC = () => {
           transition={{ delay: 0.2, duration: 0.6 }}
           className="text-lg text-gray-600 max-w-2xl mx-auto"
         >
-          At Softwicks, we don't just build software — we engineer solutions that
+          At Devstive, we don't just build software — we engineer solutions that
           solve real-world problems, enhance experiences, and drive results. Our story
           is driven by passion, innovation, and trust.
         </motion.p>

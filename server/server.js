@@ -26,7 +26,7 @@ connectDB();
 app.use(morgan('dev'));
 app.use(helmet());
 const allowedOrigins = [
-  "https://www.softwicks.com",
+  "https://www.devstive.com",
   "http://localhost:5173"
 ];
 

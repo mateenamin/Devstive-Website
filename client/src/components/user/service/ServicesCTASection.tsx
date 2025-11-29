@@ -21,7 +21,7 @@ const ServiceCTA: React.FC = () => {
           viewport={{ once: true }}
           transition={{ delay: 0.2, duration: 0.5 }}
         >
-          Whether you're launching a product, upgrading your stack, or exploring AI — Softwicks is ready to help you scale with confidence.
+          Whether you're launching a product, upgrading your stack, or exploring AI — Devstive is ready to help you scale with confidence.
         </motion.p>
 
         <motion.a
