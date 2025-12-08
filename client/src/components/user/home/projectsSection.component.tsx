@@ -1,68 +1,112 @@
-import { motion } from "framer-motion"
-import bars from "@/assets/home/bars.png"
-import { CheckCircle } from "lucide-react"
-import languages from "@/assets/home/languages.json"
-import Lottie from "lottie-react"
-import { easeOut } from "framer-motion"
 
-const ProjectsSection: React.FC = () => {
-  const technologies = [
-    "React.js, Next.js, Vue.js",
-    "TypeScript, Tailwind CSS, Bootstrap",
-    "Blade, Livewire, HTML5, CSS3",
-    "Node.js, Express.js, NestJS",
-    "Laravel, PHP, Spring Boot",
-    "Python, Django, FastAPI",
-    "Java, Kotlin",
-    "Flutter, React Native",
-    "Android (Java/Kotlin), iOS (Swift)",
-    "MySQL, PostgreSQL, SQLite",
-    "MongoDB, Redis, Supabase",
-    "AWS, Firebase, Vercel, Netlify",
-    "Docker, GitHub Actions, CI/CD Pipelines",
-    "OpenAI, LangChain, Machine Learning",
-    "Image & Video Processing (OpenCV, FFmpeg)",
-    "Figma, Adobe XD, Framer",
-    "Jira, Git, GitHub, Bitbucket",
-  ]
+import { motion } from 'framer-motion';
+import { CheckCircle, Code,  Monitor, Smartphone, Database,  Sparkles, } from 'lucide-react';
 
-  const containerVariant = { hidden: { opacity: 0, y: 40 }, visible: { opacity: 1, y: 0, transition: { duration: 0.6, ease: easeOut, staggerChildren: 0.08 } } }
-  const childVariant = { hidden: { opacity: 0 }, visible: { opacity: 1 } }
+
+
+// Technology Stack - Modern Masonry Layout
+const TechnologySection = () => {
+  const techCategories = [
+    {
+      title: "Frontend",
+      techs: ["React.js, Next.js, Vue.js", "TypeScript, Tailwind CSS", "HTML5, CSS3"],
+      icon: Monitor,
+      size: "large"
+    },
+    {
+      title: "Backend",
+      techs: ["Node.js, Express, NestJS", "Laravel, PHP, Spring Boot", "Python, Django, FastAPI"],
+      icon: Database,
+      size: "large"
+    },
+    {
+      title: "Mobile & Cloud",
+      techs: ["Flutter, React Native", "AWS, Firebase, Vercel", "Docker, CI/CD Pipelines"],
+      icon: Smartphone,
+      size: "medium"
+    },
+    {
+      title: "Databases",
+      techs: ["PostgreSQL, MongoDB", "Redis, MySQL", "Supabase"],
+      icon: Database,
+      size: "small"
+    },
+    {
+      title: "AI & Design",
+      techs: ["OpenAI, LangChain, ML", "Figma, Adobe XD", "Framer"],
+      icon: Sparkles,
+      size: "medium"
+    },
+  ];
 
   return (
-    <motion.div className="child_bars flex flex-col-reverse md:flex-row items-center justify-center" initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.3 }} variants={containerVariant}>
-      <motion.div className="w-full md:w-1/2" variants={childVariant}>
-        <div className="flex flex-col">
-          <motion.div className="flex text-center mb-4 items-center justify-start gap-4" variants={childVariant}>
-            <img src={bars} alt="bars design" className="h-2" />
-            <p className="text-lg text-indigo-900 font-medium">TECHNOLOGY STACK</p>
-          </motion.div>
+    <div className="relative min-h-screen bg-gradient-to-br from-white via-cyan-50/20 to-blue-50/30 py-24">
+      <div className="container mx-auto px-6">
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6 }}
+          viewport={{ once: true }}
+          className="text-center mb-20"
+        >
+          <div className="inline-flex items-center gap-2 px-5 py-2.5 bg-gradient-to-r from-[#26A6D8]/10 to-blue-500/10 backdrop-blur-sm rounded-full mb-8 border border-[#26A6D8]/20">
+            <Code className="w-4 h-4 text-[#26A6D8]" />
+            <span className="text-sm font-bold text-[#1a8ab8] tracking-wider">TECHNOLOGY STACK</span>
+          </div>
+          
+          <h2 className="text-5xl lg:text-6xl font-extrabold mb-6">
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#26A6D8] via-[#1e90c9] to-[#1a7fba]">
+              Enterprise-Grade
+            </span>
+            <br />
+            <span className="text-slate-900">Technology</span>
+          </h2>
+          <p className="text-xl text-slate-600 max-w-3xl mx-auto leading-relaxed">
+            We engineer scalable, secure, and high-performing solutions using proven, industry-leading technologies
+          </p>
+        </motion.div>
 
-          <motion.h2 className="subheading font-semibold mb-4 text-2xl bg-clip-text text-transparent bg-gradient-to-r from-indigo-900 via-indigo-800 to-blue-800" variants={childVariant}>
-            Enterprise-Grade Solutions Built with Proven Technologies
-          </motion.h2>
-
-          <motion.div className="flex flex-col gap-4 text-base text-gray-700" variants={childVariant}>
-            <p>At <strong>Devstive</strong>, we engineer scalable, secure, and high-performing software solutions tailored to business needs. Our team leverages a wide spectrum of technologies to deliver enterprise-grade applications, AI-powered platforms, mobile solutions, and cloud-native systems.</p>
-            <p>We follow industry best practices and modern software engineering standards to ensure maintainability, performance, and scalability at every stage of development.</p>
-
-            <motion.div className="grid grid-cols-2 gap-3 mt-2" variants={childVariant}>
-              {technologies.map((tech, index) => (
-                <motion.div key={index} className="flex items-start gap-2 text-sm text-gray-700" variants={childVariant}>
-                  <CheckCircle className="w-4 h-4 text-indigo-800 mt-[2px]" />
-                  <span>{tech}</span>
-                </motion.div>
-              ))}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
+          {techCategories.map((category, idx) => (
+            <motion.div
+              key={idx}
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ delay: idx * 0.1, duration: 0.6 }}
+              viewport={{ once: true }}
+              className={`
+                ${category.size === 'large' ? 'md:col-span-2' : ''}
+                ${category.size === 'medium' ? 'md:col-span-1' : ''}
+                group relative overflow-hidden rounded-3xl p-8 
+                bg-white shadow-lg hover:shadow-2xl transition-all duration-500
+                border border-[#26A6D8]/10 hover:border-[#26A6D8]/40
+                hover:-translate-y-2
+              `}
+            >
+              <div className="absolute inset-0 bg-gradient-to-br from-[#26A6D8]/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+              
+              <div className="relative z-10">
+                <div className="inline-flex w-14 h-14 rounded-xl bg-gradient-to-br from-[#26A6D8] to-[#1e8fc4] items-center justify-center mb-5 group-hover:scale-110 transition-transform shadow-lg">
+                  <category.icon className="w-7 h-7 text-white" />
+                </div>
+                
+                <h3 className="text-2xl font-bold text-slate-900 mb-5 group-hover:text-[#26A6D8] transition-colors">{category.title}</h3>
+                
+                <div className="space-y-3">
+                  {category.techs.map((tech, i) => (
+                    <div key={i} className="flex items-start gap-3">
+                      <CheckCircle className="w-5 h-5 text-[#26A6D8] mt-0.5 flex-shrink-0" />
+                      <span className="text-slate-700 font-medium">{tech}</span>
+                    </div>
+                  ))}
+                </div>
+              </div>
             </motion.div>
-          </motion.div>
+          ))}
         </div>
-      </motion.div>
+      </div>
+    </div>
+  );
+};
 
-      <motion.div className="w-full md:w-1/2 mb-8 md:mb-0 flex items-center justify-center" variants={childVariant}>
-        <Lottie animationData={languages} loop autoplay className="w-90 h-90 md:w-[700px] md:h-[700px]" />
-      </motion.div>
-    </motion.div>
-  )
-}
-
-export default ProjectsSection
+export default TechnologySection;

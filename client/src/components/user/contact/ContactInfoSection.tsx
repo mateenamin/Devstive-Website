@@ -8,7 +8,7 @@ const ContactInfoBar: React.FC = () => {
           <MapPin className="text-indigo-600" />
           <div>
             <h4 className="font-semibold">Address</h4>
-            <p>Devstive HQ, Lahore, Pakistan</p>
+            <p>1021 D, Bahria Orchard, Raiwind Road, Lahore, Pakistan.</p>
           </div>
         </div>
 
@@ -16,7 +16,7 @@ const ContactInfoBar: React.FC = () => {
           <Phone className="text-indigo-600" />
           <div>
             <h4 className="font-semibold">Phone</h4>
-            <p>+92 335 4342880</p>
+            <p>+92 321 4578978</p>
           </div>
         </div>
 
@@ -24,7 +24,7 @@ const ContactInfoBar: React.FC = () => {
           <Mail className="text-indigo-600" />
           <div>
             <h4 className="font-semibold">Email</h4>
-            <p>dev.soft.wicks@gmail.com</p>
+            <p>devstive.ds@gmail.com</p>
           </div>
         </div>
 
