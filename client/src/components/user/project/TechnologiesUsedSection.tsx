@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from "@/components/ui/tooltip";
+import { Zap } from "lucide-react";
 
 // Import all tech images
 import Illustrator from "@/assets/about/Adobe Illustrator.png";
@@ -115,38 +116,49 @@ const TechnologiesUsedSection: React.FC = () => {
   const rows = chunkArray(technologies, 4); // 4 scrolling rows for variety
 
   return (
-    <section className="w-full bg-indigo-50 py-20 px-6 md:px-12 overflow-hidden">
-      <div className="mx-auto text-center mb-12 max-w-4xl">
-         <motion.h2
+    <section className="relative w-full bg-gradient-to-br from-white via-cyan-50/30 to-blue-50/40 overflow-hidden py-20 px-6 md:px-12">
+      {/* Decorative Elements */}
+      <div className="absolute top-20 right-10 w-96 h-96 bg-[#26A6D8]/10 rounded-full mix-blend-multiply filter blur-3xl opacity-40"></div>
+      <div className="absolute bottom-20 left-10 w-96 h-96 bg-blue-300/20 rounded-full mix-blend-multiply filter blur-3xl opacity-40"></div>
+
+      <div className="mx-auto text-center mb-16 max-w-4xl relative z-10">
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6 }}
+          viewport={{ once: true }}
+          className="inline-flex items-center gap-3 px-5 py-2.5 bg-gradient-to-r from-[#26A6D8]/10 to-blue-500/10 backdrop-blur-sm rounded-full border border-[#26A6D8]/20 mb-6"
+        >
+          <Zap className="w-5 h-5 text-[#26A6D8]" />
+          <span className="text-sm font-bold text-[#1a8ab8] tracking-wider">OUR TECH STACK</span>
+        </motion.div>
+
+        <motion.h2
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          transition={{ duration: 0.6 }}
-          className="subheading font-semibold mb-8"
+          transition={{ duration: 0.6, delay: 0.1 }}
+          className="text-5xl lg:text-6xl font-extrabold mb-6"
         >
-          <span className="text-indigo-600">Technologies</span> We Master 
+          <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#26A6D8] via-[#1e90c9] to-[#1a7fba]">
+            Technologies
+          </span>{" "}
+          <span className="text-slate-900">We Master</span>
         </motion.h2>
-        <motion.h2
-          className="text-4xl font-bold text-indigo-900 mb-4"
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6 }}
-        >
-           
-        </motion.h2>
+
         <motion.p
-          className="text-gray-700"
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
-          transition={{ delay: 0.2, duration: 0.6 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6, delay: 0.2 }}
+          className="text-slate-600 text-lg max-w-3xl mx-auto"
         >
-          We leverage the latest tools and frameworks to build innovative, scalable, and reliable solutions.
+          We leverage the latest tools and frameworks to build innovative, scalable, and reliable solutions
         </motion.p>
       </div>
 
       <TooltipProvider>
-        <div className="space-y-8">
+        <div className="space-y-10 relative z-10">
           {rows.map((row, rowIndex) => (
             <div key={rowIndex} className="w-full overflow-hidden">
               <motion.div
@@ -157,14 +169,18 @@ const TechnologiesUsedSection: React.FC = () => {
                 {[...row, ...row].map((tech, i) => (
                   <Tooltip key={i}>
                     <TooltipTrigger asChild>
-                      <div className="flex flex-col items-center justify-center min-w-[80px] cursor-pointer group">
-                        <div className="w-16 h-16 rounded-full bg-white shadow-lg flex items-center justify-center transition-transform group-hover:scale-110">
-                          <img src={tech.icon} alt={tech.name} className="w-10 h-10 object-contain" />
+                      <div className="flex flex-col items-center justify-center min-w-[100px] cursor-pointer group">
+                        <div className="w-20 h-20 rounded-2xl bg-white/80 backdrop-blur-sm shadow-lg hover:shadow-2xl flex items-center justify-center transition-all duration-300 border border-white/20 hover:border-[#26A6D8]/30 group-hover:scale-110">
+                          <img src={tech.icon} alt={tech.name} className="w-12 h-12 object-contain" />
                         </div>
-                        <span className="mt-2 text-sm text-gray-700">{tech.name}</span>
+                        <span className="mt-3 text-sm font-medium text-slate-700 group-hover:text-[#26A6D8] transition-colors">
+                          {tech.name}
+                        </span>
                       </div>
                     </TooltipTrigger>
-                    <TooltipContent>{tech.name}</TooltipContent>
+                    <TooltipContent>
+                      <span className="font-semibold">{tech.name}</span>
+                    </TooltipContent>
                   </Tooltip>
                 ))}
               </motion.div>

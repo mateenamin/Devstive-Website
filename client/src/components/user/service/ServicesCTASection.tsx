@@ -1,41 +1,82 @@
-import { motion } from "framer-motion";
+import { motion } from 'framer-motion';
+import { 
+  Rocket, 
+  CheckCircle,
+  ArrowRight,
+} from 'lucide-react';
 
-const ServiceCTA: React.FC = () => {
+
+// CTA Section
+const ServiceCTA = () => {
   return (
-    <section className="w-full  text-indigo-800 isolate_container">
-      <div className=" mx-auto text-center">
-        <motion.h2
-          className="text-3xl md:text-4xl font-bold mb-4"
+    <div className="relative min-h-[60vh] bg-gradient-to-br from-white via-cyan-50/30 to-blue-50/40 overflow-hidden flex items-center justify-center py-20">
+      {/* Decorative Elements */}
+      <div className="absolute top-20 right-10 w-96 h-96 bg-[#26A6D8]/10 rounded-full mix-blend-multiply filter blur-3xl opacity-40"></div>
+      <div className="absolute bottom-20 left-10 w-96 h-96 bg-blue-300/20 rounded-full mix-blend-multiply filter blur-3xl opacity-40"></div>
+
+      <div className="container mx-auto px-6 text-center relative z-10">
+        <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          transition={{ duration: 0.5 }}
+          transition={{ duration: 0.6 }}
+          className="max-w-4xl mx-auto"
         >
-          Let’s Build Something Amazing Together
-        </motion.h2>
+          <div className="inline-flex items-center gap-3 px-5 py-2.5 bg-gradient-to-r from-[#26A6D8]/10 to-blue-500/10 backdrop-blur-sm rounded-full border border-[#26A6D8]/20 mb-8">
+            <Rocket className="w-5 h-5 text-[#26A6D8]" />
+            <span className="text-sm font-bold text-[#1a8ab8] tracking-wider">GET STARTED TODAY</span>
+          </div>
 
-        <motion.p
-          className="text-md md:text-lg text-black mb-8 max-w-2xl mx-auto"
-          initial={{ opacity: 0 }}
-          whileInView={{ opacity: 1 }}
-          viewport={{ once: true }}
-          transition={{ delay: 0.2, duration: 0.5 }}
-        >
-          Whether you're launching a product, upgrading your stack, or exploring AI — Devstive is ready to help you scale with confidence.
-        </motion.p>
+          <h2 className="text-4xl md:text-6xl font-extrabold mb-6 leading-tight">
+            <span className="text-slate-900">Let's Build Something</span>
+            <br />
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#26A6D8] via-[#1e90c9] to-[#1a7fba]">
+              Amazing Together
+            </span>
+          </h2>
 
-        <motion.a
-          href="/contact"
-          className="inline-block bg-indigo-700 text-white font-semibold px-6 py-3 rounded-md shadow-md hover:bg-indigo-100 transition"
-          initial={{ opacity: 0, scale: 0.95 }}
-          whileInView={{ opacity: 1, scale: 1 }}
-          viewport={{ once: true }}
-          transition={{ delay: 0.3, duration: 0.4 }}
-        >
-          Get Started Today
-        </motion.a>
+          <p className="text-xl text-slate-600 mb-10 max-w-2xl mx-auto leading-relaxed">
+            Whether you're launching a product, upgrading your stack, or exploring AI — Devstive is ready to help you scale with confidence
+          </p>
+
+          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
+            <motion.a
+              href="/contact"
+              whileHover={{ scale: 1.05 }}
+              whileTap={{ scale: 0.95 }}
+              className="px-8 py-4 bg-gradient-to-r from-[#26A6D8] to-blue-500 text-white font-bold rounded-xl shadow-lg hover:shadow-2xl transition-all duration-300 flex items-center gap-2 group"
+            >
+              Start Your Project
+              <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
+            </motion.a>
+
+            <motion.a
+              href="/portfolio"
+              whileHover={{ scale: 1.05 }}
+              whileTap={{ scale: 0.95 }}
+              className="px-8 py-4 bg-white/80 backdrop-blur-sm text-[#26A6D8] font-bold rounded-xl border border-[#26A6D8]/20 hover:border-[#26A6D8]/40 hover:bg-white transition-all duration-300 shadow-lg"
+            >
+              View Our Work
+            </motion.a>
+          </div>
+
+          <div className="mt-12 flex flex-wrap justify-center gap-8 text-slate-600">
+            <div className="flex items-center gap-2">
+              <CheckCircle className="w-5 h-5 text-[#26A6D8]" />
+              <span className="text-sm">Free Consultation</span>
+            </div>
+            <div className="flex items-center gap-2">
+              <CheckCircle className="w-5 h-5 text-[#26A6D8]" />
+              <span className="text-sm">Fast Turnaround</span>
+            </div>
+            <div className="flex items-center gap-2">
+              <CheckCircle className="w-5 h-5 text-[#26A6D8]" />
+              <span className="text-sm">24/7 Support</span>
+            </div>
+          </div>
+        </motion.div>
       </div>
-    </section>
+    </div>
   );
 };
 
