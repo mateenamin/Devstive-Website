@@ -1,6 +1,6 @@
 import  { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import {  Rocket, Sparkles, Zap,  ChevronLeft, ChevronRight, Menu} from 'lucide-react';
+import {  Rocket, Sparkles, ChevronLeft, ChevronRight, Menu} from 'lucide-react';
 
 // Hero Section with Dynamic Backgrounds
 const HeroSection = () => {

@@ -1,54 +1,7 @@
-import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { CheckCircle, Code, Monitor, Smartphone, Database, Sparkles, Layers, Cloud } from 'lucide-react';
 
 const TechnologySection = () => {
-  const [activeCategory, setActiveCategory] = useState(0);
-
-  const techCategories = [
-    {
-      title: "Frontend Development",
-      description: "Beautiful, responsive interfaces",
-      techs: ["React.js & Next.js", "Vue.js & Nuxt.js", "TypeScript", "Tailwind CSS", "HTML5 & CSS3"],
-      icon: Monitor,
-      color: "from-blue-500 to-cyan-500"
-    },
-    {
-      title: "Backend Engineering",
-      description: "Robust server-side solutions",
-      techs: ["Node.js & Express", "Laravel & PHP", "Spring Boot", "Python & Django", "NestJS"],
-      icon: Database,
-      color: "from-purple-500 to-pink-500"
-    },
-    {
-      title: "Mobile Development",
-      description: "Native & cross-platform apps",
-      techs: ["Flutter", "React Native", "iOS & Android", "Progressive Web Apps"],
-      icon: Smartphone,
-      color: "from-green-500 to-emerald-500"
-    },
-    {
-      title: "Cloud & DevOps",
-      description: "Scalable infrastructure",
-      techs: ["AWS & Azure", "Firebase", "Docker & Kubernetes", "CI/CD Pipelines", "Vercel & Netlify"],
-      icon: Cloud,
-      color: "from-orange-500 to-red-500"
-    },
-    {
-      title: "Databases",
-      description: "Data management solutions",
-      techs: ["PostgreSQL", "MongoDB", "Redis", "MySQL", "Supabase"],
-      icon: Layers,
-      color: "from-indigo-500 to-blue-500"
-    },
-    {
-      title: "AI & Design",
-      description: "Intelligence meets creativity",
-      techs: ["OpenAI Integration", "LangChain & ML", "Figma & Adobe XD", "Framer", "UI/UX Design"],
-      icon: Sparkles,
-      color: "from-yellow-500 to-amber-500"
-    }
-  ];
 
   return (
     <div className="relative min-h-screen bg-gradient-to-br from-slate-50 via-white to-blue-50/30 py-24 overflow-hidden">

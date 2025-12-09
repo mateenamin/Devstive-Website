@@ -36,7 +36,7 @@ const techCategories = [
 ];
 
 const AboutTechSection = () => {
-  const [hoveredTech, setHoveredTech] = useState(null);
+  const [hoveredTech, setHoveredTech] = useState<string | null>(null);
 
   return (
     <section className="relative min-h-screen bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950 py-32 overflow-hidden">

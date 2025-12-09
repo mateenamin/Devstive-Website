@@ -1,7 +1,6 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
 import {
-  Send,
   AtSign,
   Facebook,
   Instagram,
@@ -11,7 +10,6 @@ import {
   Phone,
   MapPin,
   ArrowRight,
-  Sparkles
 } from "lucide-react";
 
 const Footer = () => {

@@ -1,13 +1,19 @@
-import  { useState } from 'react';
+import { useState } from 'react';
 import { motion } from 'framer-motion';
-import { CheckCircle, Code,  Smartphone,  Grid3x3, ArrowRight, X, Globe, Cpu, TestTube, PenTool, TrendingUp, Lightbulb } from 'lucide-react';
+import { CheckCircle, Code, Smartphone, Grid3x3, ArrowRight, X, Globe, Cpu, TestTube, PenTool, TrendingUp, Lightbulb } from 'lucide-react';
 
-
+interface Service {
+  name: string;
+  icon: React.ElementType;
+  description: string;
+  features: string[];
+  color: string;
+}
 
 const ServicesSection = () => {
-  const [selectedService, setSelectedService] = useState(null);
+  const [selectedService, setSelectedService] = useState<Service | null>(null);
 
-  const services = [
+  const services: Service[] = [
     { 
       name: "Web Development", 
       icon: Globe, 
@@ -180,5 +186,5 @@ const ServicesSection = () => {
     </div>
   );
 };
-export default ServicesSection;
 
+export default ServicesSection;

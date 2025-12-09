@@ -14,11 +14,20 @@ import {
   X,
 } from 'lucide-react';
 
-// Services Grid Section - Inspired by Hero/Services patterns
-const ServicesGridSection = () => {
-  const [selectedService, setSelectedService] = useState(null);
+// Define a TypeScript type for a service
+type Service = {
+  title: string;
+  icon: React.FC<React.SVGProps<SVGSVGElement>>;
+  description: string;
+  features: string[];
+  gradient: string;
+  glowColor: string;
+};
 
-  const services = [
+const ServicesGridSection = () => {
+  const [selectedService, setSelectedService] = useState<Service | null>(null);
+
+  const services: Service[] = [
     {
       title: "Web App Development",
       icon: MonitorSmartphone,
@@ -93,88 +102,40 @@ const ServicesGridSection = () => {
       </div>
 
       {/* Animated Orbs */}
-      <motion.div
-        animate={{ 
-          x: [0, 100, 0],
-          y: [0, -100, 0],
-        }}
-        transition={{ duration: 20, repeat: Infinity, ease: "linear" }}
-        className="absolute top-20 right-20 w-96 h-96 bg-[#26A6D8]/20 rounded-full blur-3xl"
-      />
-      <motion.div
-        animate={{ 
-          x: [0, -80, 0],
-          y: [0, 80, 0],
-        }}
-        transition={{ duration: 15, repeat: Infinity, ease: "linear" }}
-        className="absolute bottom-20 left-20 w-96 h-96 bg-cyan-400/20 rounded-full blur-3xl"
-      />
+      <motion.div animate={{ x: [0, 100, 0], y: [0, -100, 0] }} transition={{ duration: 20, repeat: Infinity, ease: "linear" }} className="absolute top-20 right-20 w-96 h-96 bg-[#26A6D8]/20 rounded-full blur-3xl"/>
+      <motion.div animate={{ x: [0, -80, 0], y: [0, 80, 0] }} transition={{ duration: 15, repeat: Infinity, ease: "linear" }} className="absolute bottom-20 left-20 w-96 h-96 bg-cyan-400/20 rounded-full blur-3xl"/>
       
       <div className="container mx-auto px-6 relative z-10">
+        {/* Title */}
         <div className="text-center mb-16">
-          <motion.div
-            initial={{ opacity: 0, scale: 0.9 }}
-            whileInView={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 0.6 }}
-            viewport={{ once: true }}
-            className="inline-flex items-center gap-2 px-5 py-2.5 bg-[#26A6D8]/20 backdrop-blur-sm rounded-full border border-[#26A6D8]/30 mb-6"
-          >
+          <motion.div initial={{ opacity: 0, scale: 0.9 }} whileInView={{ opacity: 1, scale: 1 }} transition={{ duration: 0.6 }} viewport={{ once: true }} className="inline-flex items-center gap-2 px-5 py-2.5 bg-[#26A6D8]/20 backdrop-blur-sm rounded-full border border-[#26A6D8]/30 mb-6">
             <Sparkles className="w-4 h-4 text-[#26A6D8]" />
             <span className="text-sm font-bold text-[#26A6D8] tracking-wider">OUR SERVICES</span>
           </motion.div>
 
-          <motion.h2
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6, delay: 0.1 }}
-            className="text-5xl lg:text-7xl font-extrabold mb-6"
-          >
+          <motion.h2 initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.6, delay: 0.1 }} className="text-5xl lg:text-7xl font-extrabold mb-6">
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#26A6D8] via-[#3db5e3] to-cyan-400">
               Transformative Solutions
             </span>
           </motion.h2>
 
-          <motion.p
-            initial={{ opacity: 0 }}
-            whileInView={{ opacity: 1 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6, delay: 0.2 }}
-            className="text-xl text-slate-400 max-w-3xl mx-auto leading-relaxed"
-          >
+          <motion.p initial={{ opacity: 0 }} whileInView={{ opacity: 1 }} viewport={{ once: true }} transition={{ duration: 0.6, delay: 0.2 }} className="text-xl text-slate-400 max-w-3xl mx-auto leading-relaxed">
             We deliver comprehensive digital solutions across the full spectrum of software development, design, and marketing
           </motion.p>
         </div>
 
+        {/* Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-7xl mx-auto">
           {services.map((service, index) => (
-            <motion.div
-              key={index}
-              initial={{ opacity: 0, y: 40 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.6, delay: index * 0.08 }}
-              onClick={() => setSelectedService(service)}
-              className="group relative cursor-pointer"
-            >
-              {/* Glow effect */}
+            <motion.div key={index} initial={{ opacity: 0, y: 40 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.6, delay: index * 0.08 }} onClick={() => setSelectedService(service)} className="group relative cursor-pointer">
               <div className={`absolute inset-0 bg-gradient-to-r ${service.gradient} opacity-0 group-hover:opacity-20 transition-opacity duration-500 blur-2xl rounded-3xl`}></div>
               
               <div className="relative h-full p-7 bg-slate-800/60 backdrop-blur-md rounded-2xl border border-slate-700/50 hover:border-[#26A6D8]/50 transition-all duration-500 group-hover:transform group-hover:-translate-y-2 group-hover:shadow-2xl">
-                {/* Icon */}
                 <div className={`w-16 h-16 rounded-xl bg-gradient-to-br ${service.gradient} flex items-center justify-center mb-5 group-hover:scale-110 transition-transform duration-500 shadow-lg`}>
                   <service.icon className="w-8 h-8 text-white" />
                 </div>
-
-                {/* Content */}
-                <h3 className="text-xl font-bold text-white mb-3 group-hover:text-[#26A6D8] transition-colors">
-                  {service.title}
-                </h3>
-                <p className="text-slate-400 text-sm leading-relaxed mb-4">
-                  {service.description.substring(0, 80)}...
-                </p>
-
-                {/* Learn More */}
+                <h3 className="text-xl font-bold text-white mb-3 group-hover:text-[#26A6D8] transition-colors">{service.title}</h3>
+                <p className="text-slate-400 text-sm leading-relaxed mb-4">{service.description.substring(0, 80)}...</p>
                 <div className="flex items-center text-[#26A6D8] font-semibold text-sm opacity-0 group-hover:opacity-100 transition-opacity">
                   Learn More <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" />
                 </div>
@@ -186,24 +147,10 @@ const ServicesGridSection = () => {
         {/* Modal */}
         <AnimatePresence>
           {selectedService && (
-            <motion.div
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              exit={{ opacity: 0 }}
-              className="fixed inset-0 bg-black/85 backdrop-blur-md z-50 flex items-center justify-center p-6"
-              onClick={() => setSelectedService(null)}
-            >
-              <motion.div
-                initial={{ scale: 0.9, opacity: 0, y: 20 }}
-                animate={{ scale: 1, opacity: 1, y: 0 }}
-                exit={{ scale: 0.9, opacity: 0, y: 20 }}
-                className="bg-gradient-to-br from-slate-800 to-slate-900 rounded-3xl p-10 max-w-3xl w-full relative border border-[#26A6D8]/30 shadow-2xl"
-                onClick={(e) => e.stopPropagation()}
-              >
-                <button
-                  onClick={() => setSelectedService(null)}
-                  className="absolute top-6 right-6 w-12 h-12 rounded-full bg-slate-700/50 hover:bg-[#26A6D8]/20 border border-[#26A6D8]/30 hover:border-[#26A6D8] flex items-center justify-center transition-all group"
-                >
+            <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} className="fixed inset-0 bg-black/85 backdrop-blur-md z-50 flex items-center justify-center p-6" onClick={() => setSelectedService(null)}>
+              <motion.div initial={{ scale: 0.9, opacity: 0, y: 20 }} animate={{ scale: 1, opacity: 1, y: 0 }} exit={{ scale: 0.9, opacity: 0, y: 20 }} className="bg-gradient-to-br from-slate-800 to-slate-900 rounded-3xl p-10 max-w-3xl w-full relative border border-[#26A6D8]/30 shadow-2xl" onClick={(e) => e.stopPropagation()}>
+                
+                <button onClick={() => setSelectedService(null)} className="absolute top-6 right-6 w-12 h-12 rounded-full bg-slate-700/50 hover:bg-[#26A6D8]/20 border border-[#26A6D8]/30 hover:border-[#26A6D8] flex items-center justify-center transition-all group">
                   <X className="w-6 h-6 text-slate-400 group-hover:text-[#26A6D8]" />
                 </button>
                 
@@ -216,7 +163,7 @@ const ServicesGridSection = () => {
                 
                 <div className="space-y-3">
                   <h4 className="text-[#26A6D8] font-bold text-lg mb-4">Key Features</h4>
-                  {selectedService.features.map((feature, idx) => (
+                  {selectedService.features.map((feature: string, idx: number) => (
                     <div key={idx} className="flex items-center gap-3 text-slate-300">
                       <CheckCircle className="w-5 h-5 text-[#26A6D8] flex-shrink-0" />
                       <span>{feature}</span>
@@ -224,10 +171,7 @@ const ServicesGridSection = () => {
                   ))}
                 </div>
 
-                <button 
-                  className="mt-8 w-full py-4 px-6 bg-gradient-to-r from-[#26A6D8] to-[#1e8fc4] text-white font-bold rounded-xl hover:shadow-xl hover:shadow-[#26A6D8]/30 transition-all"
-                  onClick={() => setSelectedService(null)}
-                >
+                <button className="mt-8 w-full py-4 px-6 bg-gradient-to-r from-[#26A6D8] to-[#1e8fc4] text-white font-bold rounded-xl hover:shadow-xl hover:shadow-[#26A6D8]/30 transition-all" onClick={() => setSelectedService(null)}>
                   Get Started
                 </button>
               </motion.div>
