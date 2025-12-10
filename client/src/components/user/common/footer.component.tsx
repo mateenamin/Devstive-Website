@@ -54,7 +54,7 @@ const Footer = () => {
             className="space-y-6"
           >
             <div className="flex items-center gap-3 mb-6">
-              <img src="/common/Logo_Light.svg" alt="logo" className="mx-auto md:mx-0 w-42" />
+              <img src="/Common/Logo_Light.svg" alt="logo" className="mx-auto md:mx-0 w-42" />
             </div>
             
             <p className="text-slate-400 leading-relaxed">

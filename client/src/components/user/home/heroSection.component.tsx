@@ -86,7 +86,7 @@ const HeroSection = () => {
           animate={{ opacity: 1, x: 0 }}
           className="flex items-center gap-3"
         >
-          <img src="/common/Logo_Light.svg" alt="Logo" className="h-8" />
+          <img src="/Common/Logo_Light.svg" alt="Logo" className="h-8" />
         </motion.div>
         
         <div className="hidden lg:flex items-center gap-8">

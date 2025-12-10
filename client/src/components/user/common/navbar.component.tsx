@@ -28,7 +28,7 @@ const Navbar = () => {
           animate={{ opacity: 1, x: 0 }}
           className="flex items-center gap-3"
         >
-          <img src="/common/Logo_Dark.svg" alt="Logo" className="h-8" />
+          <img src="/Common/Logo_Dark.svg" alt="Logo" className="h-8" />
         </motion.div>
         
         {/* Desktop Navigation */}
