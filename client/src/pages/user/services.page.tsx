@@ -8,7 +8,7 @@ import WorkProcessSection from "@/components/user/service/WorkProcessSection";
 
 const ServicePage = () => {
   return (
-    <main className="h-screen overflow-y-auto  scroll-smooth scrollbar-hide">
+    <main className="overflow-y-auto  scroll-smooth scrollbar-hide">
       <ServicesHeroSection />
       <ServicesGridSection />
       <WorkProcessSection />

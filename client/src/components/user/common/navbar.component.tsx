@@ -1,4 +1,4 @@
-import { NavLink } from "react-router-dom";
+import { NavLink, useLocation } from "react-router-dom";
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
@@ -18,19 +18,27 @@ const navLinks: NavLinkItem[] = [
 
 const Navbar = () => {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const location = useLocation();
+  const isHome = location.pathname === "/";
 
   return (
-    <nav className="fixed top-0 left-0 w-full z-50 bg-transparent backdrop-blur-md">
-      <div className="container mx-auto px-6 py-6 flex items-center justify-between">
+    <nav className="absolute w-full z-100  ">
+
+      <div className="container mx-auto isolate_bars flex items-center justify-between">
         {/* Logo */}
         <motion.div
           initial={{ opacity: 0, x: -20 }}
           animate={{ opacity: 1, x: 0 }}
           className="flex items-center gap-3"
         >
-          <img src="/Common/Logo_Dark.svg" alt="Logo" className="h-8" />
+          <img
+            src={isHome ? "/Common/Logo_Light.svg" : "/Common/Logo_Dark.svg"}
+            alt="Logo"
+            className="h-8"
+          />
         </motion.div>
-        
+
+
         {/* Desktop Navigation */}
         <div className="hidden lg:flex items-center gap-8">
           {navLinks.map((link, idx) => (
@@ -43,8 +51,10 @@ const Navbar = () => {
               <NavLink
                 to={link.href}
                 className={({ isActive }) =>
-                  `text-black/80 hover:text-black font-medium transition-colors relative group ${
-                    isActive ? 'text-black' : ''
+                  `${isHome
+                    ? 'text-white/80 hover:text-white'
+                    : 'text-black/80 hover:text-black'
+                  } font-medium transition-colors relative group ${isActive ? (isHome ? 'text-white' : 'text-black') : ''
                   }`
                 }
               >
@@ -65,7 +75,7 @@ const Navbar = () => {
         </motion.button>
 
         {/* Mobile Menu Button */}
-        <button 
+        <button
           onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
           className="lg:hidden text-white"
         >
@@ -94,28 +104,26 @@ const Navbar = () => {
                   to={link.href}
                   onClick={() => setIsMobileMenuOpen(false)}
                   className={({ isActive }) =>
-                    `flex items-center px-4 py-3 rounded-lg text-lg transition-all relative ${
-                      isActive
-                        ? "text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-purple-400 font-semibold"
-                        : "text-gray-200 hover:text-white"
+                    `flex items-center px-4 py-3 rounded-lg text-lg transition-all relative ${isActive
+                      ? "text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-purple-400 font-semibold"
+                      : "text-gray-200 hover:text-white"
                     } hover:bg-gradient-to-r hover:from-blue-500/20 hover:to-purple-500/20`
                   }
                 >
                   {({ isActive }) => (
                     <>
                       <span
-                        className={`absolute left-0 top-0 h-full w-1 rounded-r-full transition-all ${
-                          isActive
-                            ? "bg-gradient-to-b from-blue-400 to-purple-400 opacity-100"
-                            : "opacity-0"
-                        }`}
+                        className={`absolute left-0 top-0 h-full w-1 rounded-r-full transition-all ${isActive
+                          ? "bg-gradient-to-b from-blue-400 to-purple-400 opacity-100"
+                          : "opacity-0"
+                          }`}
                       />
                       {link.name}
                     </>
                   )}
                 </NavLink>
               ))}
-              
+
               {/* Mobile CTA */}
               <button className="mt-4 px-6 py-3 bg-gradient-to-r from-[#26A6D8] to-[#1e8fc4] text-white font-semibold rounded-lg hover:shadow-xl hover:shadow-[#26A6D8]/30 transition-all">
                 Book a Call

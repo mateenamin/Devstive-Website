@@ -4,14 +4,14 @@ import { CheckCircle, Code, Monitor, Smartphone, Database, Sparkles, Layers, Clo
 const TechnologySection = () => {
 
   return (
-    <div className="relative min-h-screen bg-gradient-to-br from-slate-50 via-white to-blue-50/30 py-24 overflow-hidden">
+    <div className="relative  bg-gradient-to-br from-white via-cyan-50/30 to-blue-50/40 overflow-hidden">
       {/* Background Decorations */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         <div className="absolute top-20 -right-20 w-96 h-96 bg-[#26A6D8]/10 rounded-full blur-3xl"></div>
         <div className="absolute bottom-20 -left-20 w-96 h-96 bg-purple-400/10 rounded-full blur-3xl"></div>
       </div>
 
-      <div className="container mx-auto px-6 relative z-10">
+      <div className=" mx-auto isolate_container  relative z-10">
         {/* Header */}
         <motion.div
           initial={{ opacity: 0, y: 30 }}

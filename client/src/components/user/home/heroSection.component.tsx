@@ -1,6 +1,6 @@
 import  { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import {  Rocket, Sparkles, ChevronLeft, ChevronRight, Menu} from 'lucide-react';
+import {  Rocket, Sparkles} from 'lucide-react';
 
 // Hero Section with Dynamic Backgrounds
 const HeroSection = () => {
@@ -34,18 +34,11 @@ const HeroSection = () => {
     return () => clearInterval(interval);
   }, []);
 
-  const navLinks = [
-    { name: "HOME", href: "home" },
-    { name: "ABOUT", href: "about" },
-    { name: "SERVICES", href: "services" },
-    { name: "PROJECTS", href: "projects" },
-    { name: "CONTACT", href: "contact" },
-  ];
 
   const { gradient, slogan, description } = slides[current];
 
   return (
-    <section className="relative w-full min-h-screen flex flex-col overflow-hidden">
+    <section className="relative w-full pt-12 flex flex-col overflow-hidden">
       {/* Animated Background */}
       <AnimatePresence mode="wait">
         <motion.div
@@ -54,11 +47,11 @@ const HeroSection = () => {
           transition={{ duration: 1.5 }}
           className={`absolute inset-0 bg-gradient-to-br ${gradient}`}
         >
-          {/* Animated Grid Pattern */}
+          {/* Animated Grid Pattern
           <div className="absolute inset-0 opacity-10">
             <div className="absolute inset-0 bg-[linear-gradient(to_right,#26A6D8_1px,transparent_1px),linear-gradient(to_bottom,#26A6D8_1px,transparent_1px)] bg-[size:4rem_4rem]"></div>
           </div>
-          
+           */}
           {/* Floating Orbs */}
           <motion.div
             animate={{ 
@@ -79,46 +72,11 @@ const HeroSection = () => {
         </motion.div>
       </AnimatePresence>
 
-      {/* Navbar */}
-      <nav className="relative z-50 container mx-auto px-6 py-6 flex items-center justify-between">
-        <motion.div
-          initial={{ opacity: 0, x: -20 }}
-          animate={{ opacity: 1, x: 0 }}
-          className="flex items-center gap-3"
-        >
-          <img src="/Common/Logo_Light.svg" alt="Logo" className="h-8" />
-        </motion.div>
-        
-        <div className="hidden lg:flex items-center gap-8">
-          {navLinks.map((link, idx) => (
-            <motion.a
-              key={link.name}
-              href={link.href}
-              transition={{ delay: idx * 0.1 }}
-              className="text-white/80 hover:text-white font-medium transition-colors relative group"
-            >
-              {link.name}
-              <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-[#26A6D8] group-hover:w-full transition-all duration-300"></span>
-            </motion.a>
-          ))}
-        </div>
-
-        <motion.button
-          initial={{ opacity: 0, x: 20 }}
-          animate={{ opacity: 1, x: 0 }}
-          className="hidden lg:block px-6 py-3 bg-gradient-to-r from-[#26A6D8] to-[#1e8fc4] text-white font-semibold rounded-lg hover:shadow-xl hover:shadow-[#26A6D8]/30 transition-all"
-        >
-          Book a Call
-        </motion.button>
-
-        <button className="lg:hidden text-white">
-          <Menu className="w-8 h-8" />
-        </button>
-      </nav>
+      
 
       {/* Hero Content */}
-      <div className="relative z-10 flex-1 container mx-auto px-6 flex items-center">
-        <div className="max-w-4xl">
+      <div className="relative z-10 flex-1 container mx-auto isolate_container flex items-center">
+        <div className="max-w-3xl">
           <AnimatePresence mode="wait">
             <motion.div
               key={current}
@@ -137,7 +95,7 @@ const HeroSection = () => {
                 <span className="text-sm font-semibold text-[#26A6D8]">INNOVATIVE SOLUTIONS</span>
               </motion.div>
 
-              <h1 className="text-6xl lg:text-7xl font-extrabold leading-tight text-white">
+              <h1 className="text-5xl lg:text-6xl font-extrabold leading-tight text-white">
                 {slogan.prefix}
                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#26A6D8] via-[#3db5e3] to-cyan-400">
                   {slogan.highlight}
@@ -182,22 +140,10 @@ const HeroSection = () => {
         </motion.div>
       </div>
 
-      {/* Navigation Arrows */}
-      <button
-        onClick={() => setCurrent((prev) => (prev - 1 + slides.length) % slides.length)}
-        className="absolute left-6 top-1/2 -translate-y-1/2 z-20 w-12 h-12 rounded-full bg-white/10 backdrop-blur-sm border border-white/20 text-white hover:bg-[#26A6D8]/30 transition-all"
-      >
-        <ChevronLeft className="w-6 h-6 mx-auto" />
-      </button>
-      <button
-        onClick={() => setCurrent((prev) => (prev + 1) % slides.length)}
-        className="absolute right-6 top-1/2 -translate-y-1/2 z-20 w-12 h-12 rounded-full bg-white/10 backdrop-blur-sm border border-white/20 text-white hover:bg-[#26A6D8]/30 transition-all"
-      >
-        <ChevronRight className="w-6 h-6 mx-auto" />
-      </button>
+
 
       {/* Slide Indicators */}
-      <div className="absolute bottom-8 left-1/2 -translate-x-1/2 z-20 flex gap-3">
+      <div className="absolute sm:bottom-1  md:bottom-4 lg:bottom-8 left-1/2  -translate-x-1/2   z-20 flex gap-3">
         {slides.map((_, idx) => (
           <button
             key={idx}

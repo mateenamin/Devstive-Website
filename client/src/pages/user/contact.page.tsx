@@ -6,7 +6,7 @@ import MapSection from "@/components/user/contact/LocationMapSection";
 
 const ContactPage = () => {
   return (
-    <main className=" h-screen overflow-y-auto  scroll-smooth scrollbar-hide">
+    <main className=" overflow-y-auto  scroll-smooth scrollbar-hide">
      <ContactHeroSection />
       <MapSection />
       <ContactInfoBar />

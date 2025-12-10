@@ -6,7 +6,7 @@ import ServicesSection from "@/components/user/home/serviceSection.component";
 
 const HomePage = () => {
   return (
-    <main className="h-screen overflow-y-auto scroll-smooth scrollbar-hide">
+    <main className="overflow-y-auto scroll-smooth scrollbar-hide">
       <HeroSection />
       <AboutSection />
       <ProjectsSection />

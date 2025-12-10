@@ -73,12 +73,12 @@ const ServicesSection = () => {
   ];
 
   return (
-    <div className="relative min-h-screen bg-gradient-to-b from-slate-900 via-[#0d1829] to-slate-900 py-24">
+    <div className="relative bg-gradient-to-b from-slate-900 via-[#0d1829] to-slate-900 ">
       <div className="absolute inset-0 opacity-10">
         <div className="absolute inset-0 bg-[linear-gradient(to_right,#26A6D8_1px,transparent_1px),linear-gradient(to_bottom,#26A6D8_1px,transparent_1px)] bg-[size:4rem_4rem]"></div>
       </div>
       
-      <div className="container mx-auto px-6 relative z-10">
+      <div className="child_container relative z-10">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}

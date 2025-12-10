@@ -6,7 +6,7 @@ import Footer from "@/components/user/common/footer.component";
 
 const AboutPage = () => {
   return (
-    <main className="h-screen overflow-y-auto scroll-smooth scrollbar-hide">
+    <main className="overflow-y-auto scroll-smooth scrollbar-hide">
       <AboutHeroSection />
       <MissionVisionSection />
       

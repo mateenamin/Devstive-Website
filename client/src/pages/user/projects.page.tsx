@@ -8,7 +8,7 @@ import TechnologiesUsedSection from "@/components/user/project/TechnologiesUsedS
 
 const ProjectPage = () => {
   return (
-    <main className="h-screen overflow-y-auto  scroll-smooth scrollbar-hide">
+    <main className=" overflow-y-auto  scroll-smooth scrollbar-hide">
       <ProjectsHeroSection />
       <ProjectGridSection />
       <ProjectsCaseStudiesSection />

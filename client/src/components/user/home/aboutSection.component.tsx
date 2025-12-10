@@ -15,12 +15,12 @@ const AboutSection = () => {
   ];
 
   return (
-    <div className="relative min-h-screen bg-gradient-to-br from-white via-cyan-50/30 to-blue-50/40 overflow-hidden">
+    <div className="relative  bg-gradient-to-br from-white pb-1 via-cyan-50/30 to-blue-50/40 overflow-hidden">
       {/* Decorative Elements */}
       <div className="absolute top-20 right-10 w-96 h-96 bg-[#26A6D8]/10 rounded-full mix-blend-multiply filter blur-3xl opacity-40"></div>
       <div className="absolute bottom-20 left-10 w-96 h-96 bg-blue-300/20 rounded-full mix-blend-multiply filter blur-3xl opacity-40"></div>
       
-      <div className="container mx-auto px-6 py-20">
+      <div className="container mx-auto child_container">
         <div className="grid lg:grid-cols-2 gap-20 items-center">
           
           {/* Left Content */}
