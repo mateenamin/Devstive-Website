@@ -75,7 +75,7 @@ const ServicesSection = () => {
   return (
     <div className="relative bg-gradient-to-b from-slate-900 via-[#0d1829] to-slate-900 ">
       <div className="absolute inset-0 opacity-10">
-        <div className="absolute inset-0 bg-[linear-gradient(to_right,#26A6D8_1px,transparent_1px),linear-gradient(to_bottom,#26A6D8_1px,transparent_1px)] bg-[size:4rem_4rem]"></div>
+        <div className="absolute inset-0 bg-[linear-gradient(to_right,#26A6D8_1px,transparent_1px),linear-gradient(to_bottom,#26A6D8_1px,transparent_1px)] bg-[size:6rem_6rem]"></div>
       </div>
       
       <div className="child_container relative z-10">
