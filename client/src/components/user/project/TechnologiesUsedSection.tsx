@@ -116,12 +116,12 @@ const TechnologiesUsedSection: React.FC = () => {
   const rows = chunkArray(technologies, 4); // 4 scrolling rows for variety
 
   return (
-    <section className="relative w-full bg-gradient-to-br from-white via-cyan-50/30 to-blue-50/40 overflow-hidden py-20 px-6 md:px-12">
+    <section className="relative w-full bg-gradient-to-br from-white via-cyan-50/30 to-blue-50/40 overflow-hidden">
       {/* Decorative Elements */}
       <div className="absolute top-20 right-10 w-96 h-96 bg-[#26A6D8]/10 rounded-full mix-blend-multiply filter blur-3xl opacity-40"></div>
       <div className="absolute bottom-20 left-10 w-96 h-96 bg-blue-300/20 rounded-full mix-blend-multiply filter blur-3xl opacity-40"></div>
 
-      <div className="mx-auto text-center mb-16 max-w-4xl relative z-10">
+      <div className=" text-center mb-16 relative z-10">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}

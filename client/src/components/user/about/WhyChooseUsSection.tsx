@@ -50,7 +50,7 @@ const features = [
 
 const WhyChooseUsSection = () => {
   return (
-    <section className="relative min-h-screen bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 py-32 overflow-hidden">
+    <section className="relative min-h-screen bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 isolate_container overflow-hidden">
       {/* Animated Background Elements */}
       <div className="absolute inset-0 opacity-30">
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_80%_80%_at_50%_-20%,rgba(38,166,216,0.3),rgba(255,255,255,0))]"></div>
@@ -68,7 +68,7 @@ const WhyChooseUsSection = () => {
         className="absolute top-1/4 right-10 w-96 h-96 bg-[#26A6D8]/10 rounded-full mix-blend-multiply filter blur-3xl"
       />
 
-      <div className="container mx-auto px-6 relative z-10">
+      <div className="relative z-10">
         {/* Header */}
         <motion.div
           initial={{ opacity: 0, y: 30 }}
@@ -146,7 +146,7 @@ const WhyChooseUsSection = () => {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.7, delay: 0.8 }}
-          className="mt-24 text-center"
+          className="mt-14 text-center"
         >
           <div className="inline-block p-8 bg-slate-800/60 backdrop-blur-xl rounded-3xl border border-slate-700/50 hover:border-[#26A6D8]/50 transition-all duration-500 group">
             <p className="text-xl text-slate-300 mb-4">

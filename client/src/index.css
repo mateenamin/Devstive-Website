@@ -138,6 +138,9 @@
   @apply px-7 md:px-10 lg:px-14 pt-6 md:pt-12 lg:pt-24;
 }
 
+.reverse_child_container {
+  @apply px-7 md:px-10 lg:px-14 pb-6 md:pb-12 lg:pb-24;
+}
 .button {
   @apply py-5;
 }

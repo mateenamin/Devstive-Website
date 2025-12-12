@@ -39,7 +39,7 @@ const AboutTechSection = () => {
   const [hoveredTech, setHoveredTech] = useState<string | null>(null);
 
   return (
-    <section className="relative min-h-screen bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950 py-32 overflow-hidden">
+    <section className="relative min-h-screen bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950 isolate_container overflow-hidden">
       {/* Dynamic Grid Background */}
       <div className="absolute inset-0 opacity-20">
         <div className="absolute inset-0 bg-[linear-gradient(to_right,#26A6D8_1px,transparent_1px),linear-gradient(to_bottom,#26A6D8_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_50%,black_70%,transparent_100%)]"></div>
@@ -72,7 +72,7 @@ const AboutTechSection = () => {
         className="absolute bottom-20 right-20 w-96 h-96 bg-cyan-500/20 rounded-full mix-blend-multiply filter blur-3xl"
       />
 
-      <div className="container mx-auto px-6 relative z-10">
+      <div className=" relative z-10">
         {/* Header */}
         <motion.div
           initial={{ opacity: 0, y: 30 }}

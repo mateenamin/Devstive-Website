@@ -30,12 +30,12 @@ const items = [
 
 const MissionVisionSection = () => {
   return (
-    <section className="relative min-h-screen bg-gradient-to-br from-white via-cyan-50/30 to-blue-50/40 py-24 overflow-hidden">
+    <section className="relative min-h-screen bg-gradient-to-br from-white via-cyan-50/30 to-blue-50/40 isolate_container  overflow-hidden">
       {/* Decorative Elements */}
       <div className="absolute top-20 right-10 w-96 h-96 bg-[#26A6D8]/10 rounded-full mix-blend-multiply filter blur-3xl opacity-40"></div>
       <div className="absolute bottom-20 left-10 w-96 h-96 bg-cyan-300/20 rounded-full mix-blend-multiply filter blur-3xl opacity-40"></div>
 
-      <div className="container mx-auto px-6 relative z-10">
+      <div className="relative z-10">
         {/* Header */}
         <motion.div
           initial={{ opacity: 0, y: 30 }}

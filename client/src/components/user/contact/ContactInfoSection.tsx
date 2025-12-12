@@ -30,7 +30,7 @@ const ContactInfoSection: React.FC = () => {
   ];
 
   return (
-    <section className="relative w-full pb-12 overflow-hidden paddingleft paddingright paddingbottom">
+    <section className="relative w-full pb-12 overflow-hidden reverse_child_container">
       {/* Decorative Elements */}
       <div className="absolute top-10 left-10 w-72 h-72 bg-blue-300/10 rounded-full mix-blend-multiply filter blur-3xl opacity-40"></div>
       <div className="absolute bottom-10 right-10 w-72 h-72 bg-[#26A6D8]/10 rounded-full mix-blend-multiply filter blur-3xl opacity-40"></div>

@@ -43,12 +43,12 @@ const WorkProcessSection = () => {
   ];
 
   return (
-    <div className="relative min-h-screen bg-gradient-to-br from-slate-50 via-cyan-50/30 to-blue-50/40 overflow-hidden py-20">
+    <div className="relative min-h-screen bg-gradient-to-br from-slate-50 via-cyan-50/30 to-blue-50/40 overflow-hidden isolate_container">
       {/* Decorative Elements */}
       <div className="absolute top-20 right-10 w-96 h-96 bg-cyan-300/20 rounded-full mix-blend-multiply filter blur-3xl opacity-40"></div>
       <div className="absolute bottom-20 left-10 w-96 h-96 bg-blue-300/20 rounded-full mix-blend-multiply filter blur-3xl opacity-40"></div>
       
-      <div className="container mx-auto px-6 relative z-10">
+      <div className=" relative z-10">
         <div className="text-center mb-16">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
