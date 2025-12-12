@@ -47,7 +47,7 @@ const HeroSection = () => {
           transition={{ duration: 1.5 }}
           className={`absolute inset-0 bg-gradient-to-br ${gradient}`}
         >
-          Animated Grid Pattern
+          
           <div className="absolute inset-0 opacity-10">
             <div className="absolute inset-0 bg-[linear-gradient(to_right,#26A6D8_1px,transparent_1px),linear-gradient(to_bottom,#26A6D8_1px,transparent_1px)] bg-[size:10rem_10rem]"></div>
           </div>
