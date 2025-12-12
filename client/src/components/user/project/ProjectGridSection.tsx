@@ -4,33 +4,34 @@ import { ArrowRight, Zap } from "lucide-react";
 
 const projects = [
   {
-    title: "HealthTrack App",
-    description: "A fitness and diet tracking mobile app with personalized AI suggestions.",
-    image: "/projects/healthtrack.png",
-    tags: ["React Native", "Firebase", "OpenAI"],
-    link: "#",
-  },
-  {
-    title: "MarketWise",
-    description: "A SaaS platform for live stock tracking, insights, and alerts.",
-    image: "/projects/marketwise.png",
-    tags: ["Next.js", "TailwindCSS", "PostgreSQL"],
-    link: "#",
-  },
-  {
-    title: "CodeSpark AI",
+    title: "Business Transfer Hub",
     description: "AI-powered code assistant for junior developers learning JavaScript.",
-    image: "/projects/codespark.png",
-    tags: ["React", "LangChain", "Vite"],
-    link: "#",
+    image: "/projects/BTH.png",
+    tags: ["MERN", "Tailwind", "PostgresSQL","Vite"],
+    link: "https://businesstransferhub.com/",
   },
   {
-    title: "SmartStore POS",
-    description: "POS system with sales, inventory, and customer analytics dashboard.",
-    image: "/projects/smartstore.png",
-    tags: ["Laravel", "Vue.js", "MySQL"],
-    link: "#",
+    title: "TCF Canada",
+    description: "A SaaS platform for live stock tracking, insights, and alerts.",
+    image: "/projects/TCFCanada.png",
+    tags: ["WordPress","Bootstrap","Php"],
+    link: "https://tcfcanada.org/",
   },
+  {
+    title: "Premium Vanity",
+    description: "POS system with sales, inventory, and customer analytics dashboard.",
+    image: "/projects/PremiumVanity.png",
+    tags: ["Laravel", "Vue.js", "MySQL"],
+    link: "https://www.premiumvanity.ca/",
+  },
+  {
+    title: "The Carpet Centre",
+    description: "A fitness and diet tracking mobile app with personalized AI suggestions.",
+    image: "/projects/theCarpetCenter.png",
+    tags: ["WordPress","Bootstrap","Php"],
+    link: "https://carpetcentrehouse.co.uk/",
+  },
+  
 ];
 
 const ProjectGridSection: React.FC = () => {

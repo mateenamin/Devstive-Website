@@ -1,6 +1,6 @@
 import Footer from "@/components/user/common/footer.component";
 
-import ProjectsCaseStudiesSection from "@/components/user/project/ProjectCaseStudiesSection";
+// import ProjectsCaseStudiesSection from "@/components/user/project/ProjectCaseStudiesSection";
 import ProjectGridSection from "@/components/user/project/ProjectGridSection";
 import ProjectsHeroSection from "@/components/user/project/ProjectsHeroSection";
 import ProjectTestimonialsSection from "@/components/user/project/ProjectTestimonialsSection";
@@ -11,7 +11,7 @@ const ProjectPage = () => {
     <main className=" overflow-y-auto  scroll-smooth scrollbar-hide">
       <ProjectsHeroSection />
       <ProjectGridSection />
-      <ProjectsCaseStudiesSection />
+      {/* <ProjectsCaseStudiesSection /> */}
       <TechnologiesUsedSection />
       <ProjectTestimonialsSection />
       <Footer />

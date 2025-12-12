@@ -7,7 +7,7 @@ const testimonials = [
     role: "CTO, InnovateX",
     quote:
       "The Devstive team built our LMS platform flawlessly. Excellent delivery, great communication, and strong technical skills!",
-    project: "EduSphere LMS",
+    project: "TCF Canada",
     image: "/clients/sarah.png",
     rating: 5,
   },
