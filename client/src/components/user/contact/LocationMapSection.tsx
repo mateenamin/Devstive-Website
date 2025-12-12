@@ -3,12 +3,12 @@ import { MapPin } from "lucide-react";
 
 const MapSection: React.FC = () => {
   return (
-    <section className="relative w-full bg-gradient-to-br from-white via-cyan-50/30 to-blue-50/40 overflow-hidden py-20 px-6 md:px-12">
+    <section className="relative w-full isolate_container  bg-gradient-to-br from-white via-cyan-50/30 to-blue-50/40 overflow-hidden ">
       {/* Decorative Elements */}
       <div className="absolute top-20 right-10 w-96 h-96 bg-[#26A6D8]/10 rounded-full mix-blend-multiply filter blur-3xl opacity-40"></div>
       <div className="absolute bottom-20 left-10 w-96 h-96 bg-blue-300/20 rounded-full mix-blend-multiply filter blur-3xl opacity-40"></div>
 
-      <div className="max-w-6xl mx-auto relative z-10">
+      <div className=" mx-auto relative z-10">
         {/* Header */}
         <div className="text-center mb-12">
           <motion.div
@@ -59,7 +59,7 @@ const MapSection: React.FC = () => {
             loading="lazy"
             allowFullScreen
             referrerPolicy="no-referrer-when-downgrade"
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3408.5202146351867!2d74.20090377511126!3d31.317003357162413!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x391855001a2e3825%3A0xfe51b9cbae6aea10!2sBahria%20Orchard%20Raiwind%20Road%20Lahore!5e0!3m2!1sen!2s!4v1764412119109!5m2!1sen!2s"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2475.642844075973!2d74.28781357398162!3d31.51753814728491!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39190309784139dd%3A0xa54dff0184a0450b!2sFazal%20e%20Haq%20Rd%2C%20Lahore%2C%20Pakistan!5e1!3m2!1sen!2s!4v1765554942210!5m2!1sen!2s"
           ></iframe>
         </motion.div>
       </div>

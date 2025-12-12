@@ -115,27 +115,27 @@
 /* Standard */
 
 .isolate_container {
-  @apply px-7 md:px-16 lg:px-22 py-6 md:py-12 lg:py-24;
+  @apply px-7 md:px-10 lg:px-14 py-6 md:py-12 lg:py-20;
 }
 
 .full_container {
-  @apply py-6 md:py-12 lg:py-24;
+  @apply py-6 md:py-12 lg:py-20;
 }
 
 .image_container {
-  @apply px-7 md:px-16 lg:px-22 py-6 md:py-12 lg:py-24 h-48 md:h-96;
+  @apply px-7 md:px-10 lg:px-14 py-6 md:py-12 lg:py-20 h-48 md:h-96;
 }
 
 .isolate_bars {
-  @apply px-7 md:px-16 lg:px-22 py-2 md:py-3 lg:py-4;
+  @apply px-7 md:px-10 lg:px-14 py-2 md:py-3 lg:py-4;
 }
 
 .child_bars {
-  @apply px-7 md:px-16 lg:px-22 pt-2 md:pt-3 lg:pt-4;
+  @apply px-7 md:px-10 lg:px-14 pt-2 md:pt-3 lg:pt-4;
 }
 
 .child_container {
-  @apply px-7 md:px-16 lg:px-22 pt-6 md:pt-12 lg:pt-24;
+  @apply px-7 md:px-10 lg:px-14 pt-6 md:pt-12 lg:pt-24;
 }
 
 .button {

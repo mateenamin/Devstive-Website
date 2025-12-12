@@ -66,21 +66,21 @@ const Footer = () => {
                 <div className="w-10 h-10 rounded-lg bg-slate-800/50 flex items-center justify-center group-hover:bg-[#26A6D8]/20 transition-colors">
                   <Mail className="w-5 h-5" />
                 </div>
-                <span>dev.soft.wicks@gmail.com</span>
+                <span>info@devstive.com</span>
               </a>
               
               <a href="tel:+923354342880" className="flex items-center gap-3 text-slate-300 hover:text-[#26A6D8] transition-colors group">
                 <div className="w-10 h-10 rounded-lg bg-slate-800/50 flex items-center justify-center group-hover:bg-[#26A6D8]/20 transition-colors">
                   <Phone className="w-5 h-5" />
                 </div>
-                <span>+92 335 4342880</span>
+                <span>+92 321 4578978</span>
               </a>
               
               <div className="flex items-center gap-3 text-slate-300">
                 <div className="w-10 h-10 rounded-lg bg-slate-800/50 flex items-center justify-center">
                   <MapPin className="w-5 h-5" />
                 </div>
-                <span>Lahore, Pakistan</span>
+                <span className='max-w-[180px]'>Fazal-e-Haq Road, Allama Iqbal Town, Lahore, 54000, Pakistan</span>
               </div>
             </div>
           </motion.div>

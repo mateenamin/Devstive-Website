@@ -6,31 +6,31 @@ const ContactInfoSection: React.FC = () => {
     {
       icon: MapPin,
       title: "Address",
-      content: "1021 D, Bahria Orchard, Raiwind Road, Lahore, Pakistan.",
+      content: "Fazal-e-Haq Road, Allama Iqbal Town, Lahore, 54000, Pakistan.",
       gradient: "from-[#26A6D8] to-blue-500"
     },
     {
       icon: Phone,
       title: "Phone",
-      content: "+92 321 4578978",
+      content: "+92 3214578978",
       gradient: "from-indigo-500 to-purple-500"
     },
     {
       icon: Mail,
       title: "Email",
-      content: "devstive.ds@gmail.com",
+      content: "info@devstive.com",
       gradient: "from-emerald-500 to-teal-500"
     },
     {
       icon: Clock,
       title: "Hours",
-      content: "Mon–Sat: 10am – 6pm",
+      content: "Mon–Sat: 11am – 8pm",
       gradient: "from-orange-500 to-red-500"
     },
   ];
 
   return (
-    <section className="relative w-full bg-white overflow-hidden py-16 px-6 md:px-12">
+    <section className="relative w-full pb-12 overflow-hidden paddingleft paddingright paddingbottom">
       {/* Decorative Elements */}
       <div className="absolute top-10 left-10 w-72 h-72 bg-blue-300/10 rounded-full mix-blend-multiply filter blur-3xl opacity-40"></div>
       <div className="absolute bottom-10 right-10 w-72 h-72 bg-[#26A6D8]/10 rounded-full mix-blend-multiply filter blur-3xl opacity-40"></div>
