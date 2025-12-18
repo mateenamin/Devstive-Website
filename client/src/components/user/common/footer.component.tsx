@@ -31,19 +31,11 @@ const Footer = () => {
   ];
 
   return (
-    <footer className="relative w-full bg-gradient-to-br from-slate-900 via-[#0d1829] to-slate-900 text-white overflow-hidden">
-      {/* Animated Background Elements */}
-      <div className="absolute inset-0 opacity-5">
-        <div className="absolute inset-0 bg-[linear-gradient(to_right,#26A6D8_1px,transparent_1px),linear-gradient(to_bottom,#26A6D8_1px,transparent_1px)] bg-[size:6rem_6rem]"></div>
-      </div>
-      
-      {/* Glowing Orbs */}
-      <div className="absolute top-0 left-1/4 w-96 h-96 bg-[#26A6D8]/10 rounded-full mix-blend-multiply filter blur-3xl opacity-40 animate-pulse"></div>
-      <div className="absolute bottom-0 right-1/4 w-96 h-96 bg-cyan-500/10 rounded-full mix-blend-multiply filter blur-3xl opacity-40 animate-pulse delay-1000"></div>
-
-      <div className="relative z-10 child_container pb-6">
+    <footer className=" w-full bg-gradient-to-br from-slate-900 via-[#0d1829] to-slate-900 text-white overflow-hidden">
+   
+      <div className=" child_container pb-6">
         {/* Main Footer Content */}
-        <div className="grid lg:grid-cols-3 gap-12 mb-12">
+        <div className="flex flex-col md:flex-row gap-6">
           
           {/* Left: Company Info */}
           <motion.div
@@ -97,7 +89,7 @@ const Footer = () => {
               <span className="text-sm font-bold text-[#26A6D8] tracking-wider">FOLLOW US</span>
             </div>
 
-            <div className="grid grid-cols-2 gap-4">
+            <div className="grid grid-cols-1 md:grid-col-2 gap-4">
               {socialLinks.map((social, idx) => (
                 <motion.a
                   key={idx}
@@ -132,7 +124,7 @@ const Footer = () => {
             </div>
 
             <div>
-              <h3 className="text-2xl font-bold mb-3 text-transparent bg-clip-text bg-gradient-to-r from-white to-slate-300">
+              <h3 className="heading font-bold mb-3 text-transparent bg-clip-text bg-gradient-to-r from-white to-slate-300">
                 Subscribe to Our Newsletter
               </h3>
               <p className="text-slate-400 mb-6">

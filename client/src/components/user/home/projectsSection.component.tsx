@@ -85,8 +85,9 @@ const TechnologySection = () => {
           >
             <div className="absolute inset-0 bg-gradient-to-br from-purple-500/5 to-pink-500/5 opacity-0 group-hover:opacity-100 transition-opacity"></div>
             
-            <div className="relative z-10 flex items-start gap-6">
-              <div className="inline-flex w-14 h-14 rounded-xl bg-gradient-to-br from-purple-500 to-pink-500 items-center justify-center flex-shrink-0 shadow-lg">
+            <div className="relative z-10 flex flex-col items-start gap-2">
+              
+              <div className="inline-flex w-16 h-16 rounded-2xl bg-gradient-to-br from-purple-500 to-pink-500 backdrop-blur-sm items-center justify-center mb-6">
                 <Database className="w-7 h-7 text-white" />
               </div>
               

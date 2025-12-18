@@ -91,7 +91,7 @@ const ServicesSection = () => {
             <span className="text-sm font-bold text-[#26A6D8] tracking-wider">OUR SERVICES</span>
           </div>
           
-          <h2 className="text-6xl lg:text-7xl font-extrabold mb-6">
+          <h2 className="title font-extrabold mb-6">
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#26A6D8] via-[#3db5e3] to-cyan-400">
               Comprehensive Solutions
             </span>

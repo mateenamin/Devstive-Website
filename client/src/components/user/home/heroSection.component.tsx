@@ -143,7 +143,7 @@ const HeroSection = () => {
 
 
       {/* Slide Indicators */}
-      <div className="absolute sm:bottom-1  md:bottom-4 lg:bottom-8 left-1/2  -translate-x-1/2   z-20 flex gap-3">
+      <div className="absolute hidden md:flex sm:bottom-1  md:bottom-4 lg:bottom-8 left-1/2  -translate-x-1/2   z-20  gap-3">
         {slides.map((_, idx) => (
           <button
             key={idx}
