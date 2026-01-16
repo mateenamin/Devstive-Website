@@ -1,7 +1,7 @@
 import  { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import {  Rocket, Sparkles} from 'lucide-react';
-
+import {Link} from "react-router-dom"
 // Hero Section with Dynamic Backgrounds
 const HeroSection = () => {
   const [current, setCurrent] = useState(0);
@@ -108,12 +108,16 @@ const HeroSection = () => {
               </p>
 
               <div className="flex flex-wrap gap-4">
+               <Link to="/services">
                 <button className="px-8 py-4 bg-gradient-to-r from-[#26A6D8] to-[#1e8fc4] text-white font-bold rounded-lg hover:shadow-2xl hover:shadow-[#26A6D8]/40 transition-all transform hover:scale-105">
                   Get Started
                 </button>
+                </Link>
+                <Link to="/projects">
                 <button className="px-8 py-4 bg-white/10 backdrop-blur-sm text-white font-semibold rounded-lg border border-white/20 hover:bg-white/20 transition-all">
                   View Projects
                 </button>
+                </Link>
               </div>
             </motion.div>
           </AnimatePresence>
@@ -143,7 +147,7 @@ const HeroSection = () => {
 
 
       {/* Slide Indicators */}
-      <div className="absolute hidden md:flex sm:bottom-1  md:bottom-4 lg:bottom-8 left-1/2  -translate-x-1/2   z-20  gap-3">
+      <div className="absolute hidden md:flex sm:bottom-1  md:bottom-4 lg:bottom-8 left-1/2  -translate-x-1/2   z-8  gap-3">
         {slides.map((_, idx) => (
           <button
             key={idx}

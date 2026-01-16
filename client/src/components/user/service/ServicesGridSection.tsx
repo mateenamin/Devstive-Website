@@ -13,7 +13,7 @@ import {
   ArrowRight,
   X,
 } from 'lucide-react';
-
+import {Link} from "react-router-dom"
 // Define a TypeScript type for a service
 type Service = {
   title: string;
@@ -95,7 +95,7 @@ const ServicesGridSection = () => {
   ];
 
   return (
-    <div className="relative min-h-screen isolate_container bg-gradient-to-b from-slate-900 via-[#0d1829] to-slate-900 overflow-hidden ">
+    <div className="relative  min-h-screen isolate_container bg-gradient-to-b from-slate-900 via-[#0d1829] to-slate-900 overflow-hidden ">
       {/* Grid Pattern Background */}
       <div className="absolute inset-0 opacity-10">
         <div className="absolute inset-0 bg-[linear-gradient(to_right,#26A6D8_1px,transparent_1px),linear-gradient(to_bottom,#26A6D8_1px,transparent_1px)] bg-[size:4rem_4rem]"></div>
@@ -148,7 +148,7 @@ const ServicesGridSection = () => {
         <AnimatePresence>
           {selectedService && (
             <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} className="fixed inset-0 bg-black/85 backdrop-blur-md z-50 flex items-center justify-center p-6" onClick={() => setSelectedService(null)}>
-              <motion.div initial={{ scale: 0.9, opacity: 0, y: 20 }} animate={{ scale: 1, opacity: 1, y: 0 }} exit={{ scale: 0.9, opacity: 0, y: 20 }} className="bg-gradient-to-br from-slate-800 to-slate-900 rounded-3xl  w-full relative border border-[#26A6D8]/30 shadow-2xl" onClick={(e) => e.stopPropagation()}>
+              <motion.div initial={{ scale: 0.9, opacity: 0, y: 20 }} animate={{ scale: 1, opacity: 1, y: 0 }} exit={{ scale: 0.9, opacity: 0, y: 20 }} className="bg-gradient-to-br p-6 from-slate-800 to-slate-900 rounded-3xl  w-full relative border border-[#26A6D8]/30 shadow-2xl" onClick={(e) => e.stopPropagation()}>
                 
                 <button onClick={() => setSelectedService(null)} className="absolute top-6 right-6 w-12 h-12 rounded-full bg-slate-700/50 hover:bg-[#26A6D8]/20 border border-[#26A6D8]/30 hover:border-[#26A6D8] flex items-center justify-center transition-all group">
                   <X className="w-6 h-6 text-slate-400 group-hover:text-[#26A6D8]" />
@@ -171,9 +171,11 @@ const ServicesGridSection = () => {
                   ))}
                 </div>
 
-                <button className="mt-8 w-full py-4 px-6 bg-gradient-to-r from-[#26A6D8] to-[#1e8fc4] text-white font-bold rounded-xl hover:shadow-xl hover:shadow-[#26A6D8]/30 transition-all" onClick={() => setSelectedService(null)}>
+               <Link to="/contact">
+                <button className=" mt-8 w-full py-4 px-6 bg-gradient-to-r from-[#26A6D8] to-[#1e8fc4] text-white font-bold rounded-xl hover:shadow-xl hover:shadow-[#26A6D8]/30 transition-all" onClick={() => setSelectedService(null)}>
                   Get Started
                 </button>
+                </Link>
               </motion.div>
             </motion.div>
           )}

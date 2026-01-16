@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { Lightbulb, Target, ShieldCheck, Sparkles } from "lucide-react";
-
+import {Link} from "react-router-dom"
 const items = [
   {
     title: "Our Mission",
@@ -124,9 +124,11 @@ const MissionVisionSection = () => {
           <p className="text-lg text-slate-600 mb-6">
             Ready to experience the Devstive difference?
           </p>
+           <Link to="/services">
           <button className="px-8 py-4 bg-gradient-to-r from-[#26A6D8] to-[#1e8fc4] text-white font-bold rounded-xl hover:shadow-2xl hover:shadow-[#26A6D8]/40 transition-all duration-500 hover:scale-105">
             Start Your Project
           </button>
+          </Link>
         </motion.div>
       </div>
     </section>

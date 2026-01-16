@@ -108,11 +108,7 @@ const ProjectTestimonialsSection: React.FC = () => {
 
               {/* Client Info */}
               <div className="flex flex-col items-center">
-                <img
-                  src={t.image}
-                  alt={t.name}
-                  className="w-16 h-16 rounded-full object-cover border-4 border-[#26A6D8]/20 mb-3"
-                />
+                
                 <h4 className="font-bold text-slate-900 text-lg">{t.name}</h4>
                 <p className="text-sm text-slate-500 mb-2">{t.role}</p>
                 <div className="inline-block px-3 py-1 bg-[#26A6D8]/10 rounded-full">

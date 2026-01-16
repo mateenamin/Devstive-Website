@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { CheckCircle, Code, Smartphone, Grid3x3, ArrowRight, X, Globe, Cpu, TestTube, PenTool, TrendingUp, Lightbulb } from 'lucide-react';
-
+import {Link} from "react-router-dom"
 interface Service {
   name: string;
   icon: React.ElementType;
@@ -173,12 +173,15 @@ const ServicesSection = () => {
                 ))}
               </div>
 
+              <Link to="/services">
               <button 
                 className="mt-8 w-full py-4 px-6 bg-gradient-to-r from-[#26A6D8] to-[#1e8fc4] text-white font-bold rounded-xl hover:shadow-xl hover:shadow-[#26A6D8]/30 transition-all"
                 onClick={() => setSelectedService(null)}
               >
                 Get Started
               </button>
+              </Link>
+
             </motion.div>
           </motion.div>
         )}

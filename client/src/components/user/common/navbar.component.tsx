@@ -1,4 +1,4 @@
-import { NavLink, useLocation } from "react-router-dom";
+import { NavLink, useLocation,Link } from "react-router-dom";
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
@@ -22,7 +22,7 @@ const Navbar = () => {
   const isHome = location.pathname === "/";
 
   return (
-    <nav className="absolute w-full z-100  ">
+    <nav className="absolute w-full z-8">
 
       <div className="container mx-auto isolate_bars flex items-center justify-between">
         {/* Logo */}
@@ -31,11 +31,13 @@ const Navbar = () => {
           animate={{ opacity: 1, x: 0 }}
           className="flex items-center gap-3"
         >
-          <img
-            src={isHome ? "/Common/Logo_Light.svg" : "/Common/Logo_Dark.svg"}
-            alt="Logo"
-            className="h-8"
-          />
+         <Link to="/">
+            <img
+              src={isHome ? "/Common/Logo_Light.svg" : "/Common/Logo_Dark.svg"}
+              alt="Logo"
+              className="h-8 cursor-pointer"
+            />
+          </Link>
         </motion.div>
 
 
