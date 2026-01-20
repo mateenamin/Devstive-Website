@@ -1,4 +1,4 @@
-import type { Service } from "@/types/home/services/serviceTypes";
+import type { Service } from "@/lib/types/serviceTypes";
 import webdev from "@/assets/home/service/webdev.jpg";
 import marketing from "@/assets/home/service/marketing.jpg";
 import appdev from "@/assets/home/service/appdev.jpg";

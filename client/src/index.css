@@ -3,6 +3,105 @@
 
 @custom-variant dark (&:is(.dark *));
 
+/* Lato Fonts */
+@font-face {
+  font-family: 'Lato-Bold';
+  src: url('/fonts/Lato-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Lato-Semibold';
+  src: url('/fonts/Lato-Semibold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Lato-Medium';
+  src: url('/fonts/Lato-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Lato-Regular';
+  src: url('/fonts/Lato-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Lato-Light';
+  src: url('/fonts/Lato-Light.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Lato-Thin';
+  src: url('/fonts/Lato-Thin.ttf') format('truetype');
+  font-weight: 100;
+  font-style: normal;
+}
+
+/* Default theme font */
+
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.2s ease-out;
+}
+
+.animate-scaleIn {
+  animation: scaleIn 0.2s ease-out;
+}
+
+.animate-slideDown {
+  animation: slideDown 0.2s ease-out;
+}
 /* Urbanist */
 @font-face {
   font-family: 'Urbanist_Regular';
@@ -70,6 +169,15 @@
   --color-primary_dark: #0B5795;
   --color-primary_light: #26A6D8;
 
+    --color-dark:#111111;
+
+
+  --font-base: 'Lato-Regular', sans-serif;
+  --font-bold: 'Lato-Bold', sans-serif;
+  --font-semibold: 'Lato-Semibold', sans-serif;
+  --font-medium: 'Lato-Medium', sans-serif;
+  --font-light: 'Lato-Light', sans-serif;
+  --font-thin: 'Lato-Thin', sans-serif;
   /* Fonts */
   --font-base: 'Montserrat_Regular', sans-serif;
   --font-bold: 'Montserrat_Bold', sans-serif;
@@ -339,6 +447,24 @@
     @apply bg-background text-foreground;
   }
 }
+
+.bg_gradient {
+  @apply bg-gradient-to-r from-[#16A0E6] via-[#EC21BB] to-[#FEC629];
+  @apply transition-all ease-in-out duration-0 transform;
+}
+.bg_gradient_single {
+  @apply bg-gradient-to-r from-[#16A0E6]  to-[#EC21BB];
+  @apply transition-all ease-in-out duration-0 transform;
+}
+.bg_gradient_single:hover {
+  @apply bg-gradient-to-r from-[#16A0E6]/80  to-[#EC21BB]/80;
+}
+
+.bg_gradient:hover {
+  @apply bg-gradient-to-r from-[#16A0E6]/80 via-[#EC21BB]/80 to-[#FEC629]/80;
+}
+
+
 
 
  .animate-marquee {

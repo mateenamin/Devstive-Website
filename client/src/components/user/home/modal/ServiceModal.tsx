@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import type { Service } from "@/types/home/services/serviceTypes";
+import type { Service } from "@/lib/types/serviceTypes";
 import { X, CheckCircle, Sparkles, ArrowRight } from "lucide-react";
 
 type Props = {
